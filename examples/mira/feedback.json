@@ -1,0 +1,9 @@
+[
+ {"id":"E01","date":"2026-04-02","kind":"admire","object":"C01","dimension":"构图","scope":"参考","value":"喜欢侧边线","quote":"那条偏在一边的线很好看。","target":null,"test":false},
+ {"id":"E02","date":"2026-04-02","kind":"want","object":"C01","dimension":"颜色","scope":"四月聚会","value":"墨绿","quote":"这次聚会想做墨绿。","target":null,"test":false},
+ {"id":"E03","date":"2026-04-02","kind":"correct","object":"C01","dimension":"金属色","scope":"日常","value":"只要金色","quote":"只想做金色。","target":null,"test":false},
+ {"id":"E04","date":"2026-04-02","kind":"undo","object":"C01","dimension":"金属色","scope":"日常","value":"撤回","quote":"刚才说得太绝对，别限定金色。","target":"E03","test":false},
+ {"id":"E05","date":"2026-04-03","kind":"correct","object":"C01","dimension":"高度","scope":"工作日","value":"平面","quote":"喜欢位置，但凸起来会勾针织衫。","target":null,"test":false},
+ {"id":"E06","date":"2026-04-16","kind":"repeat","object":"W01","dimension":"形状和高度","scope":"工作日","value":"愿复做","quote":"短一点打字很顺，平面细线我愿意再做。","target":null,"test":false},
+ {"id":"E07","date":"2026-04-16","kind":"want","object":"C03","dimension":"颜色","scope":"测试","value":"测试占位","quote":"","target":null,"test":true}
+]

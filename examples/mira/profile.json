@@ -1,0 +1,9 @@
+{
+ "version":1,"alias":"Mira","timezone":"Asia/Shanghai",
+ "site":{"visual_preferences":["橙红海报的大标题，仅用于网页，依据 C02"],"show_personal_photos":false},
+ "constraints":["工作日要方便打字"],
+ "judgments":[
+  {"id":"J01","dimension":"长度与高度","scope":"工作日","claim":"优先短甲和平面细线","status":"本人确认","support":["E05","W01","E06"],"counter":[],"next":"换底色后仍愿意复做吗？","updated":"2026-04-16"},
+  {"id":"J02","dimension":"构图","scope":"单指","claim":"偏侧细线值得再试","status":"本人表达欣赏","support":["E01"],"counter":[],"next":"试左手无名指，确认喜欢的是位置还是材质","updated":"2026-04-16"}
+ ],"open_questions":["是否也喜欢银色？","短方圆是否想长期保留？"],"updated":"2026-04-16"
+}
